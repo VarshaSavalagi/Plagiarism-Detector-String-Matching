@@ -1,0 +1,24 @@
+PLAGIARISM REPORT
+========================================
+Similarity Score: 95.0%
+
+Matched Phrases:
+- a
+- and
+- it
+- artificial
+- branch
+- science
+- data
+- machine
+- learn
+- computing
+- computers
+- intelligence
+- allows
+- from
+- combines
+- learning
+- to
+- of
+- is

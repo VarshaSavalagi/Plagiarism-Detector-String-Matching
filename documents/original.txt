@@ -1,0 +1,5 @@
+Machine learning is a branch of artificial intelligence.
+
+It allows computers to learn from data.
+
+Data science combines statistics and computing.
