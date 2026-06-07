@@ -243,7 +243,7 @@ Plagiarism-Detector-String-Matching/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/Plagiarism-Detector-String-Matching.git
+git clone https://github.com/VarshaSavalagi/Plagiarism-Detector-String-Matching.git
 
 cd Plagiarism-Detector-String-Matching
 ```
